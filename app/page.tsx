@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation'
 import LandingNavbar from './(landing)/_components/LandingNavbar'
 import HeroSection from './(landing)/_components/HeroSection'
 import SocialProofBar from './(landing)/_components/SocialProofBar'
+import FeaturesSection from './(landing)/_components/FeaturesSection'
 
 export default async function RootPage() {
   const supabase = await createClient()
@@ -16,6 +17,7 @@ export default async function RootPage() {
       <LandingNavbar />
       <HeroSection />
       <SocialProofBar />
+      <FeaturesSection />
     </main>
   )
 }
