@@ -6,6 +6,8 @@ import SocialProofBar from './(landing)/_components/SocialProofBar'
 import FeaturesSection from './(landing)/_components/FeaturesSection'
 import ThemePreviewSection from './(landing)/_components/ThemePreviewSection'
 import PricingSection from './(landing)/_components/PricingSection'
+import CTASection from './(landing)/_components/CTASection'
+import LandingFooter from './(landing)/_components/LandingFooter'
 
 export default async function RootPage() {
   const supabase = await createClient()
@@ -22,6 +24,8 @@ export default async function RootPage() {
       <FeaturesSection />
       <ThemePreviewSection />
       <PricingSection />
+      <CTASection />
+      <LandingFooter />
     </main>
   )
 }
