@@ -1,6 +1,7 @@
 import { createClient } from '@/lib/supabase/server'
 import { redirect } from 'next/navigation'
 import LandingNavbar from './(landing)/_components/LandingNavbar'
+import HeroSection from './(landing)/_components/HeroSection'
 
 export default async function RootPage() {
   const supabase = await createClient()
@@ -12,6 +13,7 @@ export default async function RootPage() {
   return (
     <main className="overflow-x-hidden">
       <LandingNavbar />
+      <HeroSection />
     </main>
   )
 }
