@@ -1,5 +1,6 @@
 import { createClient } from '@/lib/supabase/server'
 import { redirect } from 'next/navigation'
+import LandingNavbar from './(landing)/_components/LandingNavbar'
 
 export default async function RootPage() {
   const supabase = await createClient()
@@ -10,7 +11,7 @@ export default async function RootPage() {
 
   return (
     <main className="overflow-x-hidden">
-      {/* Sections added incrementally by subsequent tasks */}
+      <LandingNavbar />
     </main>
   )
 }
