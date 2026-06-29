@@ -14,12 +14,14 @@ export default function HeroSection() {
         <p className="text-green-400 text-sm font-medium tracking-widest uppercase mb-5">
           Platform Undangan Digital Indonesia
         </p>
-        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-2">
-          Undangan Pernikahan Digital yang
+        <h1 className="mb-8">
+          <span className="block text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-2">
+            Undangan Pernikahan Digital yang
+          </span>
+          <span className="block font-dancing text-5xl sm:text-6xl lg:text-7xl text-green-400 leading-tight">
+            Elegan & Berkesan
+          </span>
         </h1>
-        <p className="font-dancing text-5xl sm:text-6xl lg:text-7xl text-green-400 leading-tight mb-8">
-          Elegan & Berkesan
-        </p>
         <p className="text-white/80 text-lg sm:text-xl max-w-xl mx-auto mb-10 leading-relaxed">
           Buat undangan digital cantik dalam hitungan menit. Bagikan ke semua
           tamu dengan mudah.

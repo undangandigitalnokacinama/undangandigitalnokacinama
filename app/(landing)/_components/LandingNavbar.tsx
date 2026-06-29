@@ -72,6 +72,8 @@ export default function LandingNavbar() {
           }`}
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-label="Toggle menu"
+          aria-expanded={mobileOpen}
+          aria-controls="mobile-menu"
         >
           {mobileOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
@@ -79,7 +81,7 @@ export default function LandingNavbar() {
 
       {/* Mobile dropdown */}
       {mobileOpen && (
-        <div className="md:hidden bg-white border-t border-gray-100 px-4 py-4 flex flex-col gap-3">
+        <div id="mobile-menu" className="md:hidden bg-white border-t border-gray-100 px-4 py-4 flex flex-col gap-3">
           {navLinks.map((link) => (
             <a
               key={link.href}
